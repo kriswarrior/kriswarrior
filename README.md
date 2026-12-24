@@ -4,7 +4,7 @@
 
 I build web, Android and computer vision software with privacy and security designed in from the start.
 
-Based in Austin, TX. Founder of [FlowMind Studio](https://flowmindstudio.com), where I design, build and run websites for local businesses.
+Based in Austin, TX. Founder of [FlowMind Studio](https://flowmindstudio.com), where I design, build and run websites for local businesses. I have built websites for 8 businesses to date, including private projects.
 
 ## Selected projects
 
